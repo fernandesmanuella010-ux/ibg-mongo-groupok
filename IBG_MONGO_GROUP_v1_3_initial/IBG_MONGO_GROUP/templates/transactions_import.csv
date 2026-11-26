@@ -1,0 +1,2 @@
+reference,uetr,direction,sender,beneficiary,source_bank,destination_bank,source_country,destination_country,amount,currency,received_amount,received_currency,fees,transaction_date,value_date,status,notes
+REF-EXEMPLE,,SORTANT,Entreprise A,Entreprise B,Banque source,Banque destination,Malte,Congo-Brazzaville,10000,EUR,9800,EUR,200,2026-11-20,2026-11-21,A_VERIFIER,Exemple fictif à remplacer

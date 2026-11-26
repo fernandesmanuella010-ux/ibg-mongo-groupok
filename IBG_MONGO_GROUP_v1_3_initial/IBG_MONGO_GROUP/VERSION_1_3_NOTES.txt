@@ -1,0 +1,13 @@
+IBG — MONGO GROUP
+Version 1.3.0 (lot initial de consolidation)
+
+- API cases/dossiers, entries et liens transactionnels
+- API de registre OSINT des sources saisies manuellement
+- API d'import de logs SIEM (CSV, JSON, JSONL/NDJSON) et tri par gravité
+- API de graphe de relations généré depuis le registre transactionnel local
+- Mise à jour de version affichée et documentation
+- Tests étendus (smoke tests)
+
+Modules API seulement : interfaces dédiées restent à développer.
+Aucun connecteur bancaire, aucune collecte OSINT automatique, aucune connexion SIEM distante.
+Ne pas utiliser en production ni sur réseau sans travaux de sécurité et tests complémentaires.

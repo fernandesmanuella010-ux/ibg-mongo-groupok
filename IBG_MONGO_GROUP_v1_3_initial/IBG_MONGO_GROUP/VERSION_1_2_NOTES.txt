@@ -1,0 +1,15 @@
+IBG MONGO GROUP — VERSION 1.2
+
+Modifications :
+1. Moteur de rapprochement pondéré (UETR 40, référence 25, parties 15, montant 10, devise 5, sens 5).
+2. UETR ou référence seul ne suffit plus à générer un candidat : un seuil et un identifiant fort sont requis.
+3. Bouton « Examiner » ouvrant les deux dossiers côte à côte.
+4. Décision humaine : CONFIRMER, REJETER ou A_VERIFIER, avec motif obligatoire pour confirmer/rejeter.
+5. Historisation des décisions dans SQLite et journal d'audit.
+6. Aucune décision ne modifie automatiquement le statut bancaire des transactions.
+
+IMPORTANT :
+- Faire une copie du dossier data/ et evidence/ avant remplacement de l'ancienne version.
+- Cette version reste un prototype local. Elle ne se connecte pas aux banques.
+- Tester avec des données fictives avant toute utilisation opérationnelle.
+- Les anciennes analyses ne sont pas recalculées. Lancer une nouvelle analyse pour appliquer le nouveau score.
